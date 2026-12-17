@@ -17,7 +17,7 @@
     "electron-builder": "^26.15.3",
     "firebase": "^12.19.0",
     "three": "^0.186.1",
-    "vite": "^8.3.4"
+    "vite": "^8.3.7"
   },
   "description": "Fast, vertical movement shooter: battle royale against bots, in the browser or on Windows.",
   "license": "MIT",
